@@ -1,6 +1,6 @@
 import chess
 import random
-from opening_dict import OUVERTURES
+from .opening_dict import OUVERTURES
 
 def historique(board):
     # Genere un tuple de chaines UCI correspondant exactement aux cles de opening_dict

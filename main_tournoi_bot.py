@@ -8,7 +8,8 @@ from engines import minimax_elagage
 from engines import minimax_elagage_quiescence
 from engines import minimax_elagage_quiescence_memo
 from engines import minimax_elagage_quiescence_endgame
-import dico_ouvertures
+
+from openings import dico_ouvertures
 
 # --- CONFIGURATION DU MATCH ---
 NOMBRE_DE_PARTIES = 50

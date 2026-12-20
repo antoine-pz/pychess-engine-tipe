@@ -7,7 +7,8 @@ from engines import minimax
 from engines import minimax_elagage
 from engines import minimax_elagage_quiescence
 from engines import minimax_elagage_quiescence_endgame
-import dico_ouvertures
+
+from openings import dico_ouvertures
 
 
 # --- CONFIGURATION DU MATCH ---

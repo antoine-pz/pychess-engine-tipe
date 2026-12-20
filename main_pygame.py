@@ -9,7 +9,7 @@ from engines import minimax  #code avec le bot minimax
 from engines import minimax_elagage #code avec le bot minimax booste a l'elagage alpha-beta
 from engines import minimax_elagage_quiescence_endgame   #contient egalement des tables de transpositions
 
-import dico_ouvertures
+from openings import dico_ouvertures
 
 #taille et fps
 TAILLE_ECHIQUIER = 1000 #echiquier carre
